@@ -7,7 +7,7 @@
        * [修改密码](resetPw)
        * [注册](register)
 
-  * 个人中心模块
+  * 用户模块
        * [收藏&评论列表](profilelists)
        * [发布评论](profilereview)
        * [收藏](profilelike)
